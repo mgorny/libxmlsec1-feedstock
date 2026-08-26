@@ -11,8 +11,7 @@ source:
   sha256: 24045199af12d93fe5fdbbbf7e386e823e4842071e9432e2b90ac108b889a923
 
 build:
-  number: 0
-  skip: win
+  number: 1
 
 requirements:
   run_exports:
